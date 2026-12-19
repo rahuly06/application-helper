@@ -3,3 +3,6 @@ master-resume.md
 .venv/
 __pycache__/
 service_account.json
+linkedin_jobs_*.csv
+*.py[cod]
+.ipynb_checkpoints/
